@@ -1,1 +1,0 @@
-import{a as t,b as n}from"./C5G93fQt.js";function i(i){if(null==i||""===i)return"";const r=n(i);return r.isFinite()?`${t(r.times(100))}%`:""}export{i as t};
